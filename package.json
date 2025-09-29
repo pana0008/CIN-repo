@@ -1,0 +1,24 @@
+{
+  "name": "cin-repo",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/pana0008/CIN-repo#readme",
+  "bugs": {
+    "url": "https://github.com/pana0008/CIN-repo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pana0008/CIN-repo.git"
+  },
+  "license": "ISC",
+  "author": "Gabby",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
